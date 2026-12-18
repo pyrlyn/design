@@ -1,3 +1,10 @@
+---
+title: macOS Liquid Glass — Design Foundations
+tags:
+  - design
+  - spec
+---
+
 # macOS Liquid Glass — Design Foundations (`v1.0`)
 
 > **Platform constraint:** Everything in this specification is **macOS-only**. Controls on iOS, web, Windows, or Linux must follow their own platform design specs.
@@ -67,3 +74,9 @@ Liquid Glass treats UI surfaces as thin, precision-ground optical glass hovering
 - **Respect macOS accessibility**:
   - When **Reduce Transparency** is enabled, promote `glass.40–80` surfaces to opaque alabaster (`#F4F6FA` / `#FFFFFF`) with crisp `#D5DBE5` borders while preserving prismatic focus rings.
   - When **Reduce Motion** is enabled, replace scale/shimmer transitions with instant cross-fades (`100ms`).
+
+## Related
+
+- Control specifications: [[01-buttons-and-selection|Buttons & Selection Controls]], [[02-inputs-sliders-pickers|Inputs, Sliders & Pickers]], [[03-windows-navigation|Windows, Sidebars & Navigation]], [[04-menus-overlays-dialogs|Menus, Overlays & Dialogs]]
+- Token values: [[Token Reference]]
+- Vault index: [[Home]]

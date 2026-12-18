@@ -1,3 +1,10 @@
+---
+title: 02 — Inputs, Sliders & Pickers
+tags:
+  - design
+  - spec
+---
+
 # 02 — Inputs, Sliders & Pickers (macOS Liquid Glass)
 
 > **Scope:** macOS desktop only (`v1.0`).
@@ -33,3 +40,9 @@
 - **Indeterminate Loader**: Frosted track with animated soft prismatic light shimmer + native macOS circular activity spinner (`Syncing...`).
 - **Glass Opacity Tokens**: Reference swatches documenting the four core glass tiers (`20%`, `40%`, `65%`, `80%`).
 - **Date & Time Picker**: Compact frosted glass capsule combining calendar icon, formatted date, and tabular time (`Oct 24, 2026 • 09:41 AM`).
+
+## Related
+
+- Foundations: [[DESIGN|Design Foundations]]
+- Token values: [[Token Reference]]
+- Vault index: [[Home]]

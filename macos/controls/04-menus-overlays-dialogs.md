@@ -1,3 +1,10 @@
+---
+title: 04 — Menus, Overlays & Dialogs
+tags:
+  - design
+  - spec
+---
+
 # 04 — Menus, Overlays & Dialogs (macOS Liquid Glass)
 
 > **Scope:** macOS desktop only (`v1.0`).
@@ -29,3 +36,9 @@
 - **Notification Toast**: Frosted `glass.80` banner (`12px` radius) with leading status check icon, title (`Changes Saved`), metadata subtitle (`Build Succeeded • now • View`).
 - **Tooltip**: High-contrast dark smoked glass capsule (`glass.tooltipDark`, `8px` radius) displaying label and shortcut (`Copy Token ⌘C`).
 - **Avatar & Utility Chips**: Capsule frosted pills (`glass.65` / `glass.80`) for people chips (`Elena V.`, `Marcus L.`), token badges (`Tokens`, `v1.4`), and subtle prismatic-rim status confirmations (`✓ Synced`).
+
+## Related
+
+- Foundations: [[DESIGN|Design Foundations]]
+- Token values: [[Token Reference]]
+- Vault index: [[Home]]
