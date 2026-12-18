@@ -1,3 +1,10 @@
+---
+title: 01 — Buttons & Selection Controls
+tags:
+  - design
+  - spec
+---
+
 # 01 — Buttons & Selection Controls (macOS Liquid Glass)
 
 > **Scope:** macOS desktop only (`v1.0`).
@@ -41,3 +48,9 @@ All buttons remain crystalline frosted glass with dark charcoal labels (`color.i
 - **Track**: Recessed frosted glass rail (`glass.40`, `border.hairline`, subtle vertical dividers between inactive segments).
 - **Active Segment**: Floating elevated `glass.80` pill with crisp specular top edge and subtle drop shadow.
 - Supports both **Text** (`Overview / Tokens / Motion`) and **Icon + Label** (`List / Grid / Columns`) macOS toolbar patterns.
+
+## Related
+
+- Foundations: [[DESIGN|Design Foundations]]
+- Token values: [[Token Reference]]
+- Vault index: [[Home]]

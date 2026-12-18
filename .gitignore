@@ -2,3 +2,5 @@
 *.swp
 *.tmp
 node_modules/
+.obsidian/workspace*.json
+.obsidian/cache

@@ -1,3 +1,10 @@
+---
+title: 03 — Windows, Sidebars & Navigation
+tags:
+  - design
+  - spec
+---
+
 # 03 — Windows, Sidebars & Navigation (macOS Liquid Glass)
 
 > **Scope:** macOS desktop only (`v1.0`).
@@ -31,3 +38,9 @@
   - `Hover`: Subtle `glass.40` row tint.
 - **Status Pills**: Muted frosted badges (`Verified`, `Active`, `Review`) maintaining calm contrast without breaking monochrome discipline.
 - **Status Bar**: Compact bottom summary strip (`12 items • Synced`) in `11px` `ink.secondary`.
+
+## Related
+
+- Foundations: [[DESIGN|Design Foundations]]
+- Token values: [[Token Reference]]
+- Vault index: [[Home]]
