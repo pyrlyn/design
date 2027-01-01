@@ -25,7 +25,8 @@ const isShadow = (value) =>
   isColor(value.color) &&
   ["offsetX", "offsetY", "blur", "spread"].every((key) => isDimension(value[key])) &&
   [undefined, true, false].includes(value.inset);
-const listOf = (check) => (value) => Array.isArray(value) && value.length > 0 && value.every(check);
+const listOf = (check) => (value) =>
+  Array.isArray(value) && value.length > 0 && value.every((item) => check(item));
 
 const TYPES = {
   color: isColor,
@@ -95,7 +96,7 @@ export function unknownTokens(text, names) {
 
 const headingText = (heading) => heading.replace(/[`*]/g, "").trim();
 const headings = (text) =>
-  [...withoutFences(text).matchAll(/^#{1,6} +(.+?) *$/gm)].map((match) => headingText(match[1]));
+  [...withoutFences(text).matchAll(/^#{1,6} (.*)$/gm)].map((match) => headingText(match[1]));
 /** GitHub's anchor of a heading. */
 const slug = (heading) =>
   heading
@@ -111,8 +112,10 @@ export function brokenLinks(path, files) {
   const report = (match, message) =>
     problems.push(`${lineOf(text, match.index)}: ${message} in ${match[0]}`);
 
-  for (const match of text.matchAll(/!?\[\[([^\]|#\\]*)(?:#([^\]|\\]+))?(?:\\?\|[^\]]*)?\]\]/g)) {
-    const [, target, heading] = match;
+  for (const match of text.matchAll(/!?\[\[([^\]\n]*)\]\]/g)) {
+    // The part before the alias; a table escapes the bar.
+    const [link] = match[1].split(/\\?\|/);
+    const [target, heading] = link.split("#");
     const found =
       target === ""
         ? path
