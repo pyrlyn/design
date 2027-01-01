@@ -16,7 +16,8 @@ If an AGENTS.md or CLAUDE.md exists higher in the tree, follow it too; on confli
 
 Platform-specific UI design system documentation for Pyrlyn: written specifications, design
 tokens and visual reference sheets. One platform is published, macOS Liquid Glass `v1.0`, under
-`macos/`. The repository has no code, build or CI.
+`macos/`. There is no product code and no build. `node scripts/check.mjs` checks the tokens, the
+token names in the notes and the links; CI runs it (`.github/workflows/check.yml`).
 
 | Path | Role |
 | --- | --- |
@@ -25,6 +26,7 @@ tokens and visual reference sheets. One platform is published, macOS Liquid Glas
 | `macos/tokens.json` | Design tokens (light mode) |
 | `macos/assets/` | Visual reference sheets |
 | `docs/` | Vault notes, starting from `docs/Home.md` |
+| `scripts/` | The check and its tests (Node, no dependencies) |
 
 ## Documentation
 

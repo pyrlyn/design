@@ -34,7 +34,8 @@ live under `color`; [[Token Reference#Naming in the specifications]] gives the m
 
 Read `macos/tokens.json` directly. Each leaf object carries the value in `$value` and its kind
 in `$type`; the path of keys is the token name. The repository ships no script or generated
-output that converts the tokens to another format.
+output that converts the tokens to another format. Dimensions, durations and shadows are
+structured values, described in [[Token Reference#Format]].
 
 ## Platform limits
 

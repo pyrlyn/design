@@ -8,8 +8,8 @@ tags:
 # Overview
 
 `pyrlyn/design` holds platform-specific UI design system documentation for Pyrlyn products:
-written specifications, design tokens and visual reference sheets. It contains no code, no build
-and no CI; every file is Markdown, JSON or an image.
+written specifications, design tokens and visual reference sheets. It contains no product code and
+no build; the one script, `scripts/check.mjs`, checks the tokens and the links, and CI runs it.
 
 ## Scope
 
