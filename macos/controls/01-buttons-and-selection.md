@@ -17,11 +17,11 @@ All buttons remain crystalline frosted glass with dark charcoal labels (`color.i
 
 | Variant | Radius | Default | Hover | Pressed | Disabled |
 |---|---|---|---|---|---|
-| **Primary** | `8px` | `glass.80`, crisp hairline border, soft specular top edge | Delicate cyan→lavender prismatic outer rim glow | Slightly deepened frosted tint + stronger prismatic rim | `glass.20`, `ink.muted`, no shadow |
-| **Secondary** | `8px` | `glass.65`, `border.hairline` | Subtle cyan→lavender rim refraction | Cool frosted tint (`glass.pressed`) | `glass.20`, `ink.muted` |
-| **Pill Action** | `9999px` | Full capsule `glass.80` | Iridescent bottom/perimeter rim shimmer | Deepened frosted glass + crisp edge | `glass.20`, `ink.muted` |
-| **Destructive** | `8px` | `glass.destructiveTint`, `border.destructive`, `ink.destructive` | Softened rose-glass glow | `glass.destructivePressed`, deeper rose border | `glass.20`, muted rose label (`45%`) |
-| **Icon Toolbar** | `8px` | `30×30px` frosted glass square | Soft prismatic halo around perimeter | `glass.pressed` | `40%` opacity |
+| **Primary** | `radius.sm` (`8px`) | `glass.80`, crisp hairline border, soft specular top edge | Delicate cyan→lavender prismatic outer rim glow | Slightly deepened frosted tint + stronger prismatic rim | `glass.20`, `ink.muted`, no shadow |
+| **Secondary** | `radius.sm` (`8px`) | `glass.65`, `border.hairline` | Subtle cyan→lavender rim refraction | Cool frosted tint (`glass.pressed`) | `glass.20`, `ink.muted` |
+| **Pill Action** | `radius.pill` (`9999px`) | Full capsule `glass.80` | Iridescent bottom/perimeter rim shimmer | Deepened frosted glass + crisp edge | `glass.20`, `ink.muted` |
+| **Destructive** | `radius.sm` (`8px`) | `glass.destructiveTint`, `border.destructive`, `ink.destructive` | Softened rose-glass glow | `glass.destructivePressed`, deeper rose border | `glass.20`, muted rose label (`45%`) |
+| **Icon Toolbar** | `radius.sm` (`8px`) | `size.controlHeight` (`30×30px`) frosted glass square | Soft prismatic halo around perimeter | `glass.pressed` | `40%` opacity |
 
 ## 2. Toggle Switches
 
@@ -32,12 +32,12 @@ All buttons remain crystalline frosted glass with dark charcoal labels (`color.i
 
 ## 3. Checkboxes & Radio Buttons
 
-- **Checkboxes** (`16×16px`, radius `5px`):
+- **Checkboxes** (`size.selectionControl`, `16×16px`, radius `radius.xs`, `5px`):
   - `Unchecked`: Clear frosted well with `border.subtle`.
   - `Checked`: Soft pastel lavender-cyan frosted glass fill + crisp dark/white checkmark.
   - `Indeterminate`: Same frosted prismatic fill with centered horizontal dash (`-`).
   - `Disabled`: `glass.20`, muted border.
-- **Radio Buttons** (`16×16px`, circle):
+- **Radio Buttons** (`size.selectionControl`, `16×16px`, circle):
   - `Unselected`: Clear frosted ring.
   - `Selected`: Frosted glass circle with soft pastel lavender-indigo inner dot.
   - `Hover`: Subtle concentric prismatic halo.

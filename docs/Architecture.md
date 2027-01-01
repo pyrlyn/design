@@ -42,14 +42,14 @@ settings.
 ### Tokens
 
 [macos/tokens.json](../macos/tokens.json) gives named values for colors, blur, radii, spacing,
-sizes, typography, shadows and motion durations. [[Token Reference]] lists every group.
+sizes, typography, shadows and motion. [[Token Reference]] lists every group.
 
 ### Control specifications
 
 The four documents in [macos/controls/](../macos/controls) describe controls state by state
 (default, hover, pressed, focused, selected, disabled and so on). They refer to tokens by short
-name, for example `glass.80`, `ink.muted` or `shadow.overlay`, and give literal pixel values
-where no token exists.
+name, for example `glass.80`, `ink.muted` or `shadow.overlay`, with the pixel value next to a
+radius or size token. The few values without a token are listed in [[Token Reference]].
 
 | Document | Controls |
 | --- | --- |

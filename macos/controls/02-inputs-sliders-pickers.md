@@ -13,7 +13,7 @@ tags:
 
 ## 1. Text Inputs & Search
 
-- **Default**: Recessed frosted glass well (`glass.40`), `8px` radius, `border.subtle`, placeholder in `ink.secondary`.
+- **Default**: Recessed frosted glass well (`glass.40`), `radius.sm` (`8px`) radius, `border.subtle`, placeholder in `ink.secondary`.
 - **Focused**: Crisp perimeter border with delicate pastel cyan → lavender → blush prismatic shimmer along the bottom edge and crisp dark caret.
 - **Error**: `border.destructive` with faint rose inner tint and inline `11px` error caption below (`ink.destructive`).
 - **Disabled**: `glass.20`, `ink.muted`, no focus ring.
@@ -22,9 +22,9 @@ tags:
 
 ## 2. Pop-Up Buttons & Combo Box
 
-- **Pop-Up Button**: Frosted glass control (`glass.65`, `8px` radius) with trailing macOS double-chevron (`⌃⌄`).
+- **Pop-Up Button**: Frosted glass control (`glass.65`, `radius.sm`, `8px`) with trailing macOS double-chevron (`⌃⌄`).
 - **Combo Box**: Editable frosted glass field paired with a divided trailing dropdown chevron (`⌄`).
-- **Open Dropdown Menu**: Floating `glass.80` menu (`12px` radius, `shadow.overlay`). Active/selected row displays a leading checkmark (`✓`) and a translucent frosted pill framed by a delicate prismatic rim glow.
+- **Open Dropdown Menu**: Floating `glass.80` menu (`radius.md`, `12px`, `shadow.overlay`). Active/selected row displays a leading checkmark (`✓`) and a translucent frosted pill framed by a delicate prismatic rim glow.
 
 ## 3. Sliders & Steppers
 
@@ -32,7 +32,7 @@ tags:
 - **Discrete Tick-Marked Slider**: Same optical track with crisp bottom tick marks (`0%`, `25%`, `50%`, `75%`, `100%`).
 - **Range Slider**: Dual circular glass thumbs spanning a translucent prismatic active segment.
 - **Stepper**: Compact frosted numeric capsule (`- | 140 px | +`) with tabular numbers (`tnum`).
-- **Rotary Dial**: Circular frosted glass knob (`36×36px`) with recessed indicator dimple and crisp degree readout (`45°`).
+- **Rotary Dial**: Circular frosted glass knob (`size.rotaryDial`, `36×36px`) with recessed indicator dimple and crisp degree readout (`45°`).
 
 ## 4. Progress, Opacity Tokens & Date/Time
 

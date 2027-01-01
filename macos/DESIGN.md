@@ -55,25 +55,25 @@ Liquid Glass treats UI surfaces as thin, precision-ground optical glass hovering
 
 - **Base grid**: `4px` micro-step / `8px` layout rhythm
 - **Corner radii**:
-  - Compact controls (checkboxes, small tags): `5px–6px`
-  - Standard macOS buttons, inputs, pop-ups: `8px`
-  - Pill actions, toggles, search fields, segmented controls: `9999px` (full capsule)
-  - Menus, popovers, cards: `12px–14px`
-  - Floating sidebars & windows: `16px`
+  - Compact controls (checkboxes, small tags): `5px–6px`, `radius.xs` (`5px`) in every control specified so far
+  - Standard macOS buttons, inputs, pop-ups: `radius.sm` (`8px`)
+  - Pill actions, toggles, search fields, segmented controls: `radius.pill` (`9999px`, full capsule)
+  - Menus, popovers, cards: `radius.md` (`12px`); the data table card and the command palette: `radius.panel` (`14px`)
+  - Floating sidebars & windows: `radius.lg` (`16px`)
 - **Standard macOS heights**:
-  - Regular button / text input / pop-up: `28px–32px`
-  - Unified toolbar: `52px`
-  - Inactive/compact titlebar: `44px`
-  - Floating sidebar width: `240px`
+  - Regular button / text input / pop-up: `28px–32px`; the token `size.controlHeight` (`30px`) is the middle
+  - Unified toolbar: `size.toolbarHeight` (`52px`)
+  - Inactive/compact titlebar: `size.titlebarCompactHeight` (`44px`)
+  - Floating sidebar width: `size.sidebarWidth` (`240px`)
 
 ## 6. Motion & Feedback
 
-- **Hover / Focus fade**: `120ms cubic-bezier(0.2, 0.8, 0.2, 1)`
-- **Press compression**: `90ms`, subtle `scale(0.985)` + deepened rim shadow
-- **Menu / Popover reveal**: `160ms`, `opacity 0 → 1` + `scale(0.97 → 1)`
+- **Hover / Focus fade**: `motion.standard` (`120ms`) with `motion.easing` (`cubic-bezier(0.2, 0.8, 0.2, 1)`)
+- **Press compression**: `motion.fast` (`90ms`), subtle `scale(0.985)` + deepened rim shadow
+- **Menu / Popover reveal**: `motion.overlay` (`160ms`), `opacity 0 → 1` + `scale(0.97 → 1)`
 - **Respect macOS accessibility**:
-  - When **Reduce Transparency** is enabled, promote `glass.40–80` surfaces to opaque alabaster (`#F4F6FA` / `#FFFFFF`) with crisp `#D5DBE5` borders while preserving prismatic focus rings.
-  - When **Reduce Motion** is enabled, replace scale/shimmer transitions with instant cross-fades (`100ms`).
+  - When **Reduce Transparency** is enabled, promote `glass.40–80` surfaces to opaque alabaster (`reduceTransparency.alabaster`, `#F4F6FA`, or `reduceTransparency.white`, `#FFFFFF`) with crisp `reduceTransparency.border` (`#D5DBE5`) borders while preserving prismatic focus rings.
+  - When **Reduce Motion** is enabled, replace scale/shimmer transitions with instant cross-fades (`motion.reduced`, `100ms`).
 
 ## Related
 
