@@ -22,11 +22,14 @@ Platform-specific UI design system documentation, visual specifications, and des
 macos/
   README.md                         macOS Liquid Glass overview & quick links
   DESIGN.md                         Material physics, prismatic rim rules, typography & accessibility
-  tokens.json                       W3C DTCG tokens for macOS Liquid Glass (light mode)
+  tokens.json                       Design tokens for macOS Liquid Glass (light mode)
   controls/
     01-buttons-and-selection.md     Push buttons, toggles, checkboxes, radios, segmented controls
     02-inputs-sliders-pickers.md    Text fields, search, pop-ups, sliders, steppers, progress & pickers
     03-windows-navigation.md        Window chrome, toolbars, tabs, path control, sidebar & data tables
     04-menus-overlays-dialogs.md    Menus, Spotlight (⌘K), alert sheets, popovers, toasts & chips
   assets/                           High-resolution visual specification sheets
+scripts/check.mjs                   Checks token values, token names in the notes, and links
 ```
+
+The tokens follow the [Design Tokens (DTCG) format 2025.10](https://www.designtokens.org/tr/2025.10/format/) with two differences: colors are CSS color strings instead of color objects, and the three `meta` entries have the type `string`, which the format does not define.

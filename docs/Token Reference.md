@@ -14,9 +14,22 @@ specifications use each group.
 ## Format
 
 The file is a nested JSON object. Each token is an object with a `$value` and a `$type`, and the
-file has a top-level `$description`. The types in use are `color`, `dimension`, `fontFamily`,
-`duration` and `string`. Dimensions and durations are written as strings with a unit (`"12px"`,
-`"120ms"`). Shadows are stored as CSS `box-shadow` strings with the type `string`.
+file has a top-level `$description`. It follows the
+[Design Tokens format 2025.10](https://www.designtokens.org/tr/2025.10/format/):
+
+| Type | Value |
+| --- | --- |
+| `dimension` | `{ "value": 12, "unit": "px" }` |
+| `duration` | `{ "value": 120, "unit": "ms" }` |
+| `fontFamily` | A list of names, the preferred one first |
+| `shadow` | A list of layers, each with `color`, `offsetX`, `offsetY`, `blur`, `spread` and `inset` |
+| `color` | A string: `#RRGGBB`, or `rgba(r, g, b, a)` |
+| `string` | Used only in `meta` |
+
+The last two rows differ from the format. It writes a color as an object with a color space and
+components, and it has no `string` type. A strict tool needs both converted or left out.
+
+`node scripts/check.mjs` checks the values, the token names in the specifications and the links.
 
 The file describes itself as "macOS only, Light Mode". There is no dark mode token set.
 

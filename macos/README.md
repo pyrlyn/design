@@ -18,7 +18,7 @@
 | # | Document | Covers |
 |---|---|---|
 | 00 | [Design Foundations](DESIGN.md) | Material physics, opacity tiers (`20% / 40% / 65% / 80%`), prismatic rim system, typography, spacing, motion, accessibility |
-| 00 | [Design Tokens](tokens.json) | W3C DTCG JSON tokens for surfaces, borders, prismatic glows, blur, radii, shadows, and typography |
+| 00 | [Design Tokens](tokens.json) | Design tokens (JSON) for surfaces, borders, prismatic glows, blur, radii, shadows, and typography |
 | 01 | [Buttons & Selection Controls](controls/01-buttons-and-selection.md) | Push buttons (`Default / Hover / Pressed / Disabled`), toggles, checkboxes, radio buttons, segmented controls |
 | 02 | [Inputs, Sliders & Pickers](controls/02-inputs-sliders-pickers.md) | Text inputs, search (`⌘K`), pop-ups, combo box, sliders, stepper, rotary dial, progress, opacity tokens, date/time |
 | 03 | [Windows, Sidebars & Navigation](controls/03-windows-navigation.md) | Unified toolbar, inactive titlebar, document tabs, path control, floating sidebar, frosted data table |
