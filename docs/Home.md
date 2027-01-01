@@ -16,6 +16,7 @@ specifications stay in their platform folders.
 - [[Architecture]]: how foundations, tokens, control specifications and reference sheets fit
   together
 - [[Usage]]: how to read the specifications and consume the tokens
+- [[remaining-work|Remaining work]]: what is left to do, by priority
 
 ## macOS Liquid Glass v1.0
 
